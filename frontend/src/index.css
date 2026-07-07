@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #161b22;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #21262d;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #30363d;
+  }
+}
+
+@layer components {
+  .sql-keyword {
+    color: #ff7b72;
+    font-weight: 600;
+  }
+  .sql-function {
+    color: #d2a8ff;
+  }
+  .sql-string {
+    color: #a5d6ff;
+  }
+  .sql-number {
+    color: #79c0ff;
+  }
+  .sql-operator {
+    color: #8b949e;
+  }
+  .sql-identifier {
+    color: #ffa657;
+  }
+}
